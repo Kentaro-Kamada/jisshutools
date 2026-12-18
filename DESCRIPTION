@@ -1,13 +1,12 @@
 Package: jisshutools
 Title: Tools for Chosa Jisshu
-Version: 0.5.1
+Version: 0.5.2
 Authors@R: 
-    person("Kentaro", "Kamada", , "kamaken0705@g.ecc.u-tokyo.ac.jp", role = c("aut", "cre"))
+    person("Kentaro", "Kamada", , "kamaken0705@gmail.com", role = c("aut", "cre"))
 Description: What the package does (one paragraph).
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 URL: https://kentaro-kamada.github.io/jisshutools/, https://github.com/Kentaro-Kamada/jisshutools
 BugReports: https://github.com/Kentaro-Kamada/jisshutools/issues
 Suggests: 
@@ -30,4 +29,5 @@ Imports:
     tidyselect,
     kamaken
 Remotes:
-    Kentaro-Kamada/kamaken@v0.3.2
+    Kentaro-Kamada/kamaken
+Config/roxygen2/version: 8.1.2
