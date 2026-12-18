@@ -9,6 +9,7 @@
 以下のコードを実行してください
 
 ``` r
+
 if(!require(remotes)) install.packages("remotes")
 remotes::install_github("Kentaro-Kamada/jisshutools")
 
@@ -20,6 +21,7 @@ library(jisshutools)
 - 2変数のクロス表
 
 ``` r
+
 # Create a sample data
 data <-
   data.frame(
@@ -40,6 +42,7 @@ result$save('hoge.xlsx')
   - 多項ロジスティック回帰：[`nnet::multinom`](https://rdrr.io/pkg/nnet/man/multinom.html)
 
 ``` r
+
 data <- tibble::tibble(
   x1 = rnorm(100, mean = 0, sd = 1),
   x2 = rnorm(100, mean = 0, sd = 1),
